@@ -815,7 +815,11 @@
        "p": [
         "Free"
        ],
-       "fmt": "Dataset"
+       "fmt": "Dataset",
+       "extra": {
+        "l": "Also: BNM open data portal, with dashboards and datasets for FX, money market and bonds",
+        "u": "https://data.bnm.gov.my"
+       }
       },
       {
        "n": "MoH COVID-19 data",

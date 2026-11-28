@@ -285,7 +285,7 @@ Once you have a project, practise explaining it. Here are datasets to build on.
 1. data.gov.my [Free] - Malaysia's open data portal, with datasets from federal and state agencies. Download them or connect through an API - https://data.gov.my/data-catalogue
 2. OpenDOSM [Free] - The Department of Statistics Malaysia's open data on population, prices, labour and GDP. CSV and Parquet downloads, free to reuse under a Creative Commons licence - https://open.dosm.gov.my/data-catalogue
 3. Public transport ridership [Free] - Daily ridership data for public transport services across Malaysia. Good raw material for a dashboard - https://data.gov.my/data-catalogue/ridership_headline
-4. Bank Negara Malaysia rates and statistics [Free] - Interest rates and other central bank statistics. Download as CSV or use the API. Credit "Source: Bank Negara Malaysia" if you publish your work - https://apikijangportal.bnm.gov.my/
+4. Bank Negara Malaysia rates and statistics [Free] - Interest rates and other central bank statistics. Download as CSV or use the API. Credit "Source: Bank Negara Malaysia" if you publish your work - https://apikijangportal.bnm.gov.my/ (Also: BNM open data portal, with dashboards and datasets for FX, money market and bonds: https://data.bnm.gov.my)
 5. MoH COVID-19 data [Free] - The Ministry of Health's official COVID-19 data on GitHub, including cases, hospital admissions and vaccinations as CSV files. It's historical, so best for practising time series and data cleaning - https://github.com/MoH-Malaysia/covid19-public
 
 **Global**
